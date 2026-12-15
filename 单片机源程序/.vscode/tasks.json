@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Template (Keil)",
+      "type": "shell",
+      "command": "D:\\Keil_v5\\UV4\\UV4.exe",
+      "args": [
+        "-b",
+        "Template.uvprojx"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/USER"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    }
+  ]
+}
